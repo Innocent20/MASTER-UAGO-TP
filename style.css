@@ -1,0 +1,34 @@
+:root{--encre:#10343b;--vert:#0f6b66;--pale:#eaf3f1;--blanc:#fff;--alerte:#b3261e;--ambre:#f2b632}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif;line-height:1.6;color:var(--encre);background:var(--blanc)}
+.wrap{width:min(1040px,92%);margin:auto}
+header{border-bottom:1px solid #d5e4e1}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding:1rem 0}
+.logo{font-weight:800;font-size:1.2rem}
+nav{display:flex;gap:.4rem}
+nav a{padding:.45rem .9rem;border-radius:6px;color:var(--encre);text-decoration:none;font-weight:600}
+nav a[aria-current]{background:var(--encre);color:var(--blanc)}
+a{color:var(--vert)}
+a:focus-visible{outline:3px solid var(--ambre);outline-offset:2px}
+.hero{background:var(--encre);color:var(--blanc);padding:3.5rem 0}
+.hero .wrap{display:grid;grid-template-columns:3fr 2fr;gap:2.5rem;align-items:center}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin-bottom:1rem}
+h2{font-size:1.6rem;line-height:1.25;margin-bottom:1rem}
+h3{font-size:1.1rem;margin-bottom:.4rem}
+.appel{display:block;background:var(--ambre);color:var(--encre);text-align:center;padding:1.5rem;border-radius:14px;text-decoration:none}
+.appel strong{display:block;font-size:clamp(4rem,12vw,7rem);line-height:1}
+section{padding:3rem 0}
+.teinte{background:var(--pale)}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+.bloc{border-top:4px solid var(--vert);padding-top:.9rem}
+.bloc.danger{border-color:var(--alerte)}
+ul,ol{padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.chiffres{display:flex;flex-wrap:wrap;gap:2.5rem;margin-bottom:.8rem}
+.chiffres b{display:block;font-size:2.2rem;color:var(--alerte)}
+.note{font-size:.9rem}
+.urgence{border-left:6px solid var(--alerte);background:#fdeeed;padding:1rem 1.2rem;margin-top:1.5rem}
+dt{font-weight:700;margin-top:1rem}
+footer{background:var(--encre);color:var(--blanc);padding:1.5rem 0;font-size:.9rem}
+footer a{color:var(--ambre)}
+@media(max-width:700px){.hero{padding:2.5rem 0}.hero .wrap{grid-template-columns:1fr}nav{width:100%}nav a{flex:1;text-align:center}}
