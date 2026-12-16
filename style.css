@@ -32,3 +32,10 @@ dt{font-weight:700;margin-top:1rem}
 footer{background:var(--encre);color:var(--blanc);padding:1.5rem 0;font-size:.9rem}
 footer a{color:var(--ambre)}
 @media(max-width:700px){.hero{padding:2.5rem 0}.hero .wrap{grid-template-columns:1fr}nav{width:100%}nav a{flex:1;text-align:center}}
+nav{flex-wrap:wrap}
+.hero img{width:100%;max-width:380px;height:auto;justify-self:center}
+.carte{text-decoration:none;color:inherit;background:var(--pale);border-radius:12px;padding:1rem}
+.carte img{width:100%;max-width:200px;display:block;margin:0 auto .5rem}
+.appel strong{font-size:3.5rem}
+.appel{margin-top:1.5rem;display:inline-block;padding:.8rem 2rem}
+@media(max-width:700px){nav a{flex:1 1 30%}}
